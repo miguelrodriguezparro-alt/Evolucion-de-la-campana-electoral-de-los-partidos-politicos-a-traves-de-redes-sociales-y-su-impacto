@@ -1,0 +1,150 @@
+{
+ "pp-foto": {
+  "red": "x",
+  "nombre": "Partido Popular",
+  "usuario": "@ppopular",
+  "fecha": "17 oct 2026",
+  "texto": "La foto de la campaña ❤️",
+  "cifra": "Rozó los 3 millones de visualizaciones",
+  "url": "https://x.com/ppopular/status/2111428832058044668",
+  "aviso": "Imagen hecha con IA"
+ },
+ "sanchez-zurdo": {
+  "red": "x",
+  "nombre": "Pedro Sánchez",
+  "usuario": "@sanchezcastejon",
+  "fecha": "21 oct 2026",
+  "texto": "Sí, soy zurdo. #ZurdosYOrgullosos #ZurdasYOrgullosas",
+  "cifra": "En TikTok llegó a 5,3 millones de visualizaciones",
+  "url": "https://x.com/sanchezcastejon/status/2112793467642630210"
+ },
+ "pp-zurdos": {
+  "red": "x",
+  "nombre": "Partido Popular",
+  "usuario": "@ppopular",
+  "fecha": "21 oct 2026",
+  "texto": "Sí, son zurdos",
+  "cifra": "Superó los 2,3 millones de visualizaciones",
+  "url": "https://x.com/ppopular/status/2113002026204344766",
+  "aviso": "Vídeo hecho con IA"
+ },
+ "revuelta": {
+  "red": "x",
+  "nombre": "La Revuelta",
+  "usuario": "@LaRevuelta_TVE",
+  "fecha": "22 oct 2026",
+  "texto": "Primer candidato en confirmar.",
+  "cifra": "La entrevista tuvo 4.387.000 espectadores de media",
+  "url": "https://x.com/LaRevuelta_TVE/status/2113263004540150068"
+ },
+ "sanchez-wild": {
+  "red": "x",
+  "nombre": "Pedro Sánchez",
+  "usuario": "@sanchezcastejon",
+  "fecha": "23 oct 2026",
+  "texto": "Gracias por la invitación, @JordiWild. Ahí estaré. ¡@NachoAmela, acuérdate de que mi lado bueno es el izquierdo!",
+  "cifra": "El tuit más visto de la campaña: 14,4 millones de visualizaciones",
+  "url": "https://x.com/sanchezcastejon/status/2113697802748305625"
+ },
+ "sanchez-lula": {
+  "red": "x",
+  "nombre": "Pedro Sánchez",
+  "usuario": "@sanchezcastejon",
+  "fecha": "26 oct 2026",
+  "texto": "¡Gran victoria de @LulaOficial! Lo que ha pasado en Brasil, pasará en España. La remontada del progresismo global acaba de comenzar",
+  "cifra": "El tuit con más interacciones de la campaña: 226.108",
+  "url": "https://x.com/sanchezcastejon/status/2114620336952185021"
+ },
+ "sanchez-trump": {
+  "red": "x",
+  "nombre": "Pedro Sánchez",
+  "usuario": "@sanchezcastejon",
+  "fecha": "4 nov 2026",
+  "texto": "Ayer, la sociedad estadounidense votó contra las políticas que solo empobrecen. Contra el odio. Contra el machismo…",
+  "cifra": "Más de 2 millones de visualizaciones y 145.000 interacciones",
+  "url": "https://x.com/sanchezcastejon/status/2117900193706147987"
+ },
+ "montero-metrika": {
+  "red": "tt",
+  "nombre": "Irene Montero",
+  "usuario": "@irenemontero_",
+  "fecha": "5 nov 2026",
+  "texto": "Qué ganas tenía de conocerte XOXO",
+  "cifra": "382.347 interacciones y más de 2,3 millones de visualizaciones",
+  "url": "https://www.tiktok.com/@irenemontero_/video/7704621996553866518"
+ },
+ "anotop": {
+  "red": "x",
+  "nombre": "Carlos-C-R",
+  "usuario": "@CarlosC51041800",
+  "fecha": "22 nov 2026",
+  "texto": "Creo que Feijóo va a dejar tirada a la Intxaurrondo. Será una jugada 100% ANATOP AT.",
+  "cifra": "La broma de «Anotop At», compartida por un usuario",
+  "url": "https://x.com/CarlosC51041800/status/2124556540149383420",
+  "aviso": "Montaje"
+ },
+ "ig-reel": {
+  "red": "ig",
+  "nombre": "Gabriel Rufián",
+  "usuario": "@gabrielrufian",
+  "fecha": "2 nov 2026",
+  "texto": "Esta ya me la sé",
+  "cifra": "En TikTok, «Esta ya me la sé» llegó a 22,3 millones de visualizaciones",
+  "url": "https://www.instagram.com/reels/DfQJkGSp3_7/"
+ },
+ "psoe-cancion": {
+  "red": "tt",
+  "nombre": "PSOE",
+  "usuario": "@psoe",
+  "fecha": "16 nov 2026",
+  "texto": "Nosotros también",
+  "cifra": "La canción se usó en cerca de 9.000 vídeos de TikTok",
+  "url": "https://www.tiktok.com/@psoe/video/7708697929376173334"
+ },
+ "psoe-ester": {
+  "red": "tt",
+  "nombre": "PSOE",
+  "usuario": "@psoe",
+  "fecha": "17 nov 2026",
+  "texto": "Gracias Ester, gracias PP",
+  "cifra": "47.444 interacciones y 293.738 visualizaciones",
+  "url": "https://www.tiktok.com/@psoe/video/7709246317427576086"
+ },
+ "pp-ronaldo": {
+  "red": "tt",
+  "nombre": "Partido Popular",
+  "usuario": "@partidopopular",
+  "fecha": "17 nov 2026",
+  "texto": "Number one, not number 7",
+  "cifra": "58.787 interacciones y 306.159 visualizaciones",
+  "url": "https://www.tiktok.com/@partidopopular/video/7709123050158968086",
+  "aviso": "Montaje con IA"
+ },
+ "ppmadrid": {
+  "red": "x",
+  "nombre": "PP Comunidad de Madrid",
+  "usuario": "@ppmadrid",
+  "fecha": "17 nov 2026",
+  "texto": "Confianza confianza, lo que se dice confianza, no inspira mucha.",
+  "cifra": "Más de 355.000 visualizaciones",
+  "url": "https://x.com/ppmadrid/status/2122606184817385531"
+ },
+ "colau": {
+  "red": "x",
+  "nombre": "Ada Colau",
+  "usuario": "@AdaColau",
+  "fecha": "14 nov 2026",
+  "texto": "Tengo un mensaje para @JordiWild",
+  "cifra": "Casi 3,9 millones de visualizaciones",
+  "url": "https://x.com/AdaColau/status/2121559049133047912/video/1"
+ },
+ "vox-noche": {
+  "red": "x",
+  "nombre": "Vox",
+  "usuario": "@vox_es",
+  "fecha": "30 nov 2026",
+  "texto": "¡MISIÓN CUMPLIDA!",
+  "cifra": "El mensaje de Vox en la noche electoral",
+  "url": "https://x.com/vox_es/status/2127179627856588841"
+ }
+}

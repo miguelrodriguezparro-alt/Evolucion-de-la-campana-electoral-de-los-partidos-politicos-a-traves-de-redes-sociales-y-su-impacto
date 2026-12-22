@@ -1,0 +1,10 @@
+# Página generada con src/generar.py
+/index.html
+
+# Python
+__pycache__/
+.venv/
+
+# Claves y configuración local
+.env
+.env.*

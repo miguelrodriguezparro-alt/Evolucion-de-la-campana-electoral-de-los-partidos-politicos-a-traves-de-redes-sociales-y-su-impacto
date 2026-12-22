@@ -1,0 +1,72 @@
+{
+ "1": {
+  "titulo": "Tramo 1: Vox marca el mayor pico, 475.482 interacciones el 11 de octubre",
+  "sub": "Interacciones por día de la cuenta de cada partido en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "partidos",
+  "alt": "Gráfico de líneas: interacciones por día de Vox, PP, PSOE, Podemos y Frente Amplio del 5 al 20 de octubre. Vox marca el mayor pico, 475.482 interacciones el 11 de octubre, con el TikTok «recuperarlo todo».",
+  "pie": "<b>Gráfico 1.</b> Interacciones por día de los partidos en el tramo 1. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "2": {
+  "titulo": "Tramo 1: Abascal sube a 192.022 el 9 de octubre y Sánchez, a 158.666 el 14",
+  "sub": "Interacciones por día de cada político en X; en este tramo no hay cifras de sus vídeos en otras redes",
+  "tipo": "politicos",
+  "alt": "Gráfico de líneas: interacciones por día de Abascal, Colau, Sánchez, Montero y Feijóo en el tramo 1. Abascal sube a 192.022 el 9 de octubre y Sánchez a 158.666 el 14.",
+  "pie": "<b>Gráfico 2.</b> Interacciones por día de los políticos en el tramo 1. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "3": {
+  "titulo": "Tramo 2: el PP se dispara el 21 de octubre, con 360.586 interacciones",
+  "sub": "Interacciones por día de la cuenta de cada partido en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "partidos",
+  "alt": "Gráfico de líneas: interacciones por día de los partidos del 21 al 26 de octubre. El PP se dispara el 21 de octubre con 360.586 interacciones.",
+  "pie": "<b>Gráfico 3.</b> Interacciones por día de los partidos en el tramo 2. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "4": {
+  "titulo": "Tramo 2: Sánchez llega a 1,14 millones el 21 de octubre con «Sí, soy zurdo»",
+  "sub": "Interacciones por día de cada político en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "politicos",
+  "alt": "Gráfico de líneas: interacciones por día de los políticos en el tramo 2. Sánchez llega a 1,14 millones el 21 de octubre con «Sí, soy zurdo».",
+  "pie": "<b>Gráfico 4.</b> Interacciones por día de los políticos en el tramo 2. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "5": {
+  "titulo": "Tramo 3: Vox llega a 194.906 el 10 de noviembre, tras La Revuelta",
+  "sub": "Interacciones por día de la cuenta de cada partido en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "partidos",
+  "alt": "Gráfico de líneas: interacciones por día de los partidos del 27 de octubre al 12 de noviembre. Vox llega a 194.906 el 10 de noviembre, tras La Revuelta.",
+  "pie": "<b>Gráfico 5.</b> Interacciones por día de los partidos en el tramo 3. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "6": {
+  "titulo": "Tramo 3: Abascal llega a 592.195 el 10 de noviembre y Montero, a 430.453 el 5",
+  "sub": "Interacciones por día de cada político en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "politicos",
+  "alt": "Gráfico de líneas: interacciones por día de los políticos en el tramo 3. Abascal llega a 592.195 el 10 de noviembre y Montero a 430.453 el 5.",
+  "pie": "<b>Gráfico 6.</b> Interacciones por día de los políticos en el tramo 3. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "7": {
+  "titulo": "Tramo 4: el PP (115.165) y Vox (111.585) tocan techo el 27 de noviembre",
+  "sub": "Interacciones por día de la cuenta de cada partido en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "partidos",
+  "alt": "Gráfico de líneas: interacciones por día de los partidos del 13 al 29 de noviembre. El PP (115.165) y Vox (111.585) tocan techo el 27 de noviembre.",
+  "pie": "<b>Gráfico 7.</b> Interacciones por día de los partidos en el tramo 4. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "8": {
+  "titulo": "Tramo 4: Sánchez va por delante y toca 390.632 interacciones el 27 de noviembre",
+  "sub": "Interacciones por día de cada político en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "politicos",
+  "alt": "Gráfico de líneas: interacciones por día de los políticos en el tramo 4. Sánchez va por delante y toca 390.632 interacciones el 27 de noviembre.",
+  "pie": "<b>Gráfico 8.</b> Interacciones por día de los políticos en el tramo 4. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "9": {
+  "titulo": "Los cuatro tramos: Vox y el PP marcan los mayores picos, los dos en octubre",
+  "sub": "Interacciones por día de la cuenta de cada partido en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "partidos",
+  "alt": "Gráfico de líneas: interacciones por día de los partidos en los cuatro tramos, del 5 de octubre al 29 de noviembre. Vox y el PP marcan los mayores picos, los dos en octubre.",
+  "pie": "<b>Gráfico 9.</b> Interacciones por día de los partidos en los cuatro tramos. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ },
+ "10": {
+  "titulo": "Los cuatro tramos: Sánchez marca el mayor pico, 1,14 millones el 21 de octubre",
+  "sub": "Interacciones por día de cada político en X, más los vídeos de TikTok e Instagram con cifras",
+  "tipo": "politicos",
+  "alt": "Gráfico de líneas: interacciones por día de los políticos en los cuatro tramos. Sánchez marca el mayor pico, 1,14 millones el 21 de octubre.",
+  "pie": "<b>Gráfico 10.</b> Interacciones por día de los políticos en los cuatro tramos. Elaborado con datos de Tweet Elecciones (X) y con las publicaciones de TikTok e Instagram que tienen cifras."
+ }
+}

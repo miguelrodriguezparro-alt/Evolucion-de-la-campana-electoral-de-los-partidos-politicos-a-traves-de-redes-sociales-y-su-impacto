@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolución de la campaña electoral en redes sociales</title>
+<meta name="claude:search" content="Reportaje de investigación sobre la campaña de las elecciones generales del 29 de noviembre de 2026 en las redes sociales, dividida en cuatro tramos y cerrada con una conclusión, con gráficos de interacciones por partido y por político y capturas grandes de las publicaciones de X, TikTok e Instagram que llevan al original. Un menú lateral oculto, que se abre con un botón de tres rayas, guarda todas las citas y los gráficos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#120a18);--ink:light-dark(#17111c,#efe8f2);--mute:light-dark(#5d5466,#b3a8ba);
+--deep:#1d1029;--deep-ink:#f6eff8;--acc:#ff4d5e;--acc-ink:light-dark(#d4243a,#ff6b7a);
+--soft:light-dark(#f4eef6,#1f1427);--line:light-dark(#e3dae7,#33263c);--side:light-dark(#faf7fb,#170e1e);
+--disp:"Archivo",system-ui,sans-serif;--body:"Source Serif 4",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.68 var(--body);overflow-x:clip}
+html{scroll-padding-top:72px}
+h1,h2,h3{font-family:var(--disp);font-stretch:85%;line-height:1.08;margin:0}
+a{color:var(--acc-ink)}
+
+/* Portada */
+.hero{background:var(--deep);color:var(--deep-ink)}
+.hero-in{max-width:1320px;margin:auto;padding:44px 20px 60px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.kicker{font:700 15px var(--disp);color:var(--acc);margin-bottom:16px}
+.hero h1{font-size:clamp(32px,4.8vw,56px);font-weight:900;font-stretch:80%;line-height:1.04}
+.lede{font-size:clamp(18px,2vw,21px);margin:22px 0 26px;max-width:36em;color:#ddd0e3}
+.by{font:500 15px var(--disp);display:flex;gap:6px 18px;flex-wrap:wrap;color:#c9bccf}
+.by b{color:#fff}
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 10px}
+.six a{display:block;color:#fff;text-decoration:none}
+.six img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px;background:#2a1a38}
+.six a:hover img,.six a:focus-visible img{outline:3px solid var(--acc);outline-offset:2px}.six a:focus-visible{outline:0}
+.six b{display:block;font:800 16px/1.2 var(--disp);margin-top:8px}
+.six span{display:block;font:500 13px/1.3 var(--disp);color:#c9bccf}
+@media(max-width:820px){.hero-in{grid-template-columns:minmax(0,1fr);gap:32px}.six{max-width:560px}}
+
+/* Barra superior: botón de tres rayas e índice */
+.barra{position:sticky;top:0;z-index:20;background:var(--deep)}
+.barra>div:first-child{padding:6px 20px;display:flex;align-items:center;gap:20px}
+#abre{flex:none;display:grid;place-items:center;width:52px;height:46px;border:0;border-radius:10px;background:#d4243a;color:#fff;cursor:pointer}
+#abre svg{width:28px;height:28px}
+#abre:hover{background:#b51a2f}
+nav.idx{flex:1;display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;font:600 15px var(--disp);white-space:nowrap}
+nav.idx::-webkit-scrollbar{display:none}
+nav.idx a{flex:none;color:#fff;text-decoration:none;padding:12px 0}
+nav.idx a:hover,nav.idx a:focus-visible{color:#ff8b96}
+#bar{height:4px;width:0;background:var(--acc);margin-bottom:-4px;position:relative}
+
+/* Menú oculto, siempre oscuro. Para pasarlo a la derecha: left/right en #menu y el signo en "entra" */
+#menu{color-scheme:dark;position:fixed;top:0;bottom:0;left:0;right:auto;width:min(460px,92vw);height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#160c1f;color:var(--ink);overflow:hidden;box-shadow:0 0 60px #000a}
+#menu[open]{display:flex;flex-direction:column;animation:entra .22s ease-out}
+@keyframes entra{from{transform:translateX(-100%)}}
+#menu::backdrop{background:#0b0510b8}
+.mh{flex:none;display:flex;align-items:center;gap:8px;padding:12px 10px 12px 16px;border-bottom:1px solid #3b2c46}
+.tabs{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:12px;background:#2a1a38}
+.tabs button{min-height:44px;border:0;border-radius:9px;background:transparent;color:#e6dbeb;font:800 17px var(--disp);cursor:pointer}
+.tabs button:hover{background:#3b2850}
+.tabs button[aria-selected=true]{background:#fff;color:#1d1029}
+.tabs span{font-weight:600;font-size:14px;margin-left:3px}
+@media(max-width:350px){.tabs span{display:none}}
+#cierra{flex:none;width:48px;height:48px;border:0;border-radius:10px;background:transparent;color:#fff;font:700 20px var(--disp);cursor:pointer}
+#cierra:hover{background:#2a1a38}
+.panel{flex:1;position:relative;overflow-y:auto;overscroll-behavior:contain;padding:18px 20px 60px}
+.panel[hidden]{display:none}
+.sub,#nada{font:500 15px/1.45 var(--disp);color:var(--mute);margin:0 0 14px}
+#q{width:100%;font:16px var(--disp);padding:12px;border:1px solid #57446a;background:#0d0613;color:var(--ink);border-radius:8px}
+#nada{margin-top:18px}
+.panel h3{font-size:17px;margin:28px 0 6px;padding-bottom:7px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;gap:12px}
+.panel h3 span{color:var(--mute);font-weight:600}
+.src{font-size:15px;line-height:1.5;padding:12px 0 14px;border-bottom:1px solid var(--line)}
+.src:focus{outline:0}
+.src .n{font:800 13px var(--disp);color:#1d0f14;background:var(--acc-ink);border-radius:4px;padding:1px 6px;margin-right:6px}
+.src a{display:block;width:fit-content;margin:4px 0;font:600 14px var(--disp);overflow-wrap:anywhere}
+.src .use{color:var(--mute);font-size:14.5px}
+.src.hit,.src.hit:focus{background:#46192a;box-shadow:0 0 0 8px #46192a;outline:2px solid var(--acc);outline-offset:8px;border-radius:2px}
+.mg{padding:4px 0 22px;margin-bottom:20px;border-bottom:1px solid var(--line)}
+.mg p{font:700 16px/1.35 var(--disp);margin:0 0 10px}
+.mg p b{display:block;font-weight:600;font-size:14px;color:var(--mute);margin-bottom:2px}
+.mg-v{display:block;width:100%;padding:8px;border:0;border-radius:8px;background:#fff;cursor:zoom-in}
+.mg-v img{display:block;width:100%;height:auto}
+.mg-v:hover{outline:3px solid var(--acc)}
+.mg div{display:flex;gap:10px;margin-top:12px}
+.mg div>*{flex:1;display:grid;place-items:center;min-height:44px;border:1px solid #57446a;border-radius:22px;background:#2a1a38;color:#fff;font:700 15px var(--disp);text-decoration:none;cursor:pointer}
+.mg div>*:hover{border-color:var(--acc)}
+#abre:focus-visible,#menu button:focus-visible,#menu a:focus-visible,#q:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.tabs button[aria-selected=true]:focus-visible{outline-color:var(--acc)}
+
+/* Estructura */
+.wrap{max-width:1080px;margin:auto;padding:0 20px 40px}
+article p,article h2{max-width:740px;margin-inline:auto}
+
+/* Texto */
+section{padding:52px 0 4px}
+section h2{font-size:clamp(28px,3.6vw,40px);font-weight:850;margin-bottom:22px}
+p{margin:0 0 1.1em}
+.thesis{font:700 clamp(21px,2.4vw,25px)/1.3 var(--disp);font-stretch:90%;border-left:5px solid var(--acc);padding:4px 0 4px 20px;margin-block:28px}
+sup{line-height:0}
+a.c{font:700 13px var(--disp);text-decoration:none;color:var(--acc-ink);padding:0 2px;cursor:pointer}
+a.c:hover{text-decoration:underline}
+a.ci{color:inherit;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:2px;cursor:pointer}
+
+/* Publicaciones: la captura real es la tarjeta */
+.emb{display:grid;justify-items:center;margin:34px 0}
+.pair{max-width:892px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px;margin:34px auto}
+.post{display:flex;flex-direction:column;width:100%;max-width:560px;border-radius:16px;overflow:hidden;text-decoration:none;background:#fff;color:#0f1419;border:1px solid #cfd9de;box-shadow:0 8px 28px #0000001a;transition:transform .15s,box-shadow .15s}
+.post:hover{transform:translateY(-3px);box-shadow:0 14px 36px #0003}
+.post:focus-visible{outline:4px solid var(--acc);outline-offset:3px}
+.post img{display:block;width:100%;height:auto;max-height:780px;object-fit:contain}
+.post.tt{max-width:400px;background:#121212;color:#fff;border-color:#121212}
+.post.ig{max-width:420px}
+.pair .post{max-width:none}
+.ph{display:flex;align-items:center;gap:12px;padding:14px 16px}
+.ph svg{width:30px;height:30px;flex:none}
+.ph b{display:block;font:800 17px/1.25 var(--disp)}
+.ph span{display:block;font:500 14px/1.3 var(--disp);color:#c4c4c4}
+.cov{position:relative;display:block}
+.tk .cov img{aspect-ratio:3/4;object-fit:cover}
+.pair:not(.tk) .cov img{aspect-ratio:1;object-fit:cover}
+.cov::before{content:"";position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;background:#000a;border:2px solid #fff}
+.cov::after{content:"";position:absolute;inset:0;margin:auto;width:0;height:0;border-left:24px solid #fff;border-top:14px solid transparent;border-bottom:14px solid transparent;transform:translateX(4px)}
+.ft{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 14px;padding:14px 16px 16px;border-top:1px solid #e3e9ec}
+.tt .ft{border-top-color:#2c2c2c}
+.ft .m{flex:1 1 190px;font:600 15px/1.4 var(--disp)}
+.ft .ia{display:table;background:#ffe1e5;color:#9c1228;font:800 13px/1 var(--disp);padding:6px 10px;border-radius:20px;margin-bottom:7px}
+.ft .go{font:800 16px/1 var(--disp);background:#0f1419;color:#fff;padding:14px 20px;border-radius:30px;white-space:nowrap}
+.tt .go{background:#e0183f}.ig .go{background:#c1267a}
+
+/* Gráficos: la imagen original del documento */
+.g{margin:40px 0}
+.g img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 0 0 10px #fff;border-radius:2px;cursor:zoom-in}
+.gh,.hint{display:none}
+.gf{display:flex;justify-content:space-between;align-items:flex-start;gap:10px 24px;margin-top:22px}
+figcaption{font-size:14.5px;color:var(--mute);line-height:1.5}
+figcaption b{color:var(--ink)}
+.amp{flex:none;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:22px;background:var(--soft);color:var(--ink);font:700 14px var(--disp);cursor:pointer}
+.amp:hover{border-color:var(--acc)}.amp:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:600px){
+ .g{margin:32px -20px;padding:22px 0 18px;background:#fff;color:#17111c;border-block:1px solid #e3dae7}
+ .gh{display:block;padding:0 20px 14px}
+ .gh h3{font-size:21px;line-height:1.15}
+ .gh h3,.gh p{max-width:none}
+ .gh p{font:500 14px/1.4 var(--disp);color:#5d5466;margin:6px 0 10px}
+ .leg{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0;padding:0;list-style:none;font:700 14px var(--disp)}
+ .leg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+ .chart{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .crop{width:732px;padding-left:12px;overflow:hidden}
+ .g img{width:720px;max-width:none;margin-top:-56px;box-shadow:none}
+ .hint{display:block;font:600 14px var(--disp);color:#5d5466;padding:8px 20px 0}
+ .gf{flex-direction:column;padding:0 20px;margin-top:12px}
+ .g figcaption{color:#5d5466}.g figcaption b{color:#17111c}
+ .g .amp{width:100%;background:#1d1029;color:#fff;border-color:#1d1029;font-size:16px;min-height:48px;order:-1}
+}
+/* Gráfico a pantalla completa */
+html:has(#lb[open]){overflow:hidden}
+#lb{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:transparent;overflow:hidden}
+#lb::backdrop{background:#000d}
+#lb img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:auto;max-width:none;background:#fff;padding:12px;border-radius:8px}
+#lb.rot img{transform:translate(-50%,-50%) rotate(90deg)}
+#lb button{position:absolute;top:12px;right:12px;width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:#17111c;font:800 20px var(--disp);box-shadow:0 2px 12px #0006;cursor:pointer}
+#lb.rot button{top:auto;bottom:12px}
+footer{background:var(--deep);color:#c9bccf;padding:32px 20px;font:500 14px var(--disp);text-align:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="barra">
+  <div>
+    <button id="abre" type="button" aria-label="Abrir el menú de citas y gráficos" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M3.5 6h17M3.5 12h17M3.5 18h17"/></svg></button>
+    <nav class="idx" aria-label="Índice"><a href="#introduccion">Introducción</a><a href="#tramo-1">Tramo 1</a><a href="#tramo-2">Tramo 2</a><a href="#tramo-3">Tramo 3</a><a href="#tramo-4">Tramo 4</a><a href="#cuatro-tramos">Los cuatro tramos</a><a href="#conclusion">Conclusión</a></nav>
+  </div>
+  <div id="bar"></div>
+</header>
+
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <div class="kicker">Trabajo de investigación · Elecciones generales del 29 de noviembre de 2026</div>
+      <h1>Evolución de la campaña electoral de los partidos políticos a través de redes sociales y su impacto</h1>
+      <p class="lede">En la campaña del 29N, los partidos usaron las redes más para movilizar a los suyos y llamar la atención que para convencer a quienes piensan distinto. Se analiza qué publicaron, cómo lo hicieron y qué respuesta tuvieron en los cuatro tramos de la campaña.</p>
+      <div class="by"><span>Por <b>Miguel Rodríguez Parro</b></span><span>Diciembre de 2026</span><span>Lectura: 18 min</span></div>
+    </div>
+    <!--PORTADA-->
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+  <section id="introduccion">
+    <h2>Introducción</h2>
+    <p>El 29 de noviembre de 2026 se celebraron elecciones generales en España, y buena parte de la campaña se vivió en las redes sociales. Esto, siendo algo bastante común hoy en día, antes era inimaginable: que las redes sociales pudiesen servir para hacer una buena o una mala campaña electoral.</p>
+    <p>En 1940, Paul Lazarsfeld ya estudió unas elecciones en Estados Unidos y vio que los medios casi nunca cambian la opinión de la gente, sino que refuerzan lo que ya piensa<sup><a class="c" data-f="lazarsfeld"></a></sup>. En 1972, McCombs y Shaw añadieron que los medios influyen sobre todo en los temas que nos parecen importantes<sup><a class="c" data-f="mccombs"></a></sup>. Las redes han cambiado esta situación: los políticos hablan directamente con los ciudadanos, sin hacer falta pasar por los periodistas, y es un algoritmo el que decide qué ve cada persona.</p>
+    <p>El tema merece estudiarse porque cada vez más gente se informa así. En el mundo, las redes y plataformas de vídeo (54%) ya superan a la televisión (52%) como vía para llegar a las noticias. TikTok ha pasado del 1% en 2020 al 12%, y llega al 42% entre los jóvenes de 18 a 24 años (<a class="ci" data-f="merca2">Merca2</a>). En España, el 59% de los jóvenes de esa edad se informó por redes en la semana anterior a la encuesta, frente al 47% de toda la población (<a class="ci" data-f="labiano">Digital News Report España 2026</a>), y en Instagram y TikTok unos seis de cada diez contactos con las noticias son accidentales (<a class="ci" data-f="sierra">Digital News Report España 2026</a>). Según el Eurobarómetro de 2025, el 49% de los jóvenes se informa en plataformas y el 44% por televisión, y para la política prefieren Instagram (47%) y TikTok (39%) (<a class="ci" data-f="marcos">Vozpópuli</a>).</p>
+    <p>Sin embargo, llegar a mucha gente no significa convencerla. Los profesores Raisiel D. Rodríguez y Jacob González-Castro coinciden en esa idea, y Rodríguez añade que las redes activan a quienes ya están de acuerdo, pero convencen poco a los indecisos (<a class="ci" data-f="marcos">Vozpópuli</a>). La mitad de los jóvenes españoles sigue a creadores de contenido, pero solo el 32% de ellos reconoce haber cambiado de opinión por su influencia (<a class="ci" data-f="marcos">Fundación SM, 2026</a>). Además, un experimento con decenas de miles de usuarios en las elecciones estadounidenses de 2020 comprobó que cambiar el algoritmo no modificó de forma clara sus opiniones políticas en tres meses (<a class="ci" data-f="guess">Guess y otros, 2023</a>).</p>
+    <p>Lo que sí cambia es el tono. Los vídeos cortos, el humor y los ataques destacan más que las propuestas, y eso alimenta la división: la polarización afectiva, es decir, el rechazo a quien piensa distinto, creció un 30,6% entre 2021 y 2024 (<a class="ci" data-f="marcos">Vozpópuli</a>). También preocupan los bulos: al 81,9% de los españoles le inquietan las noticias falsas y el 84,3% ve necesarios los verificadores (<a class="ci" data-f="cis">CIS, estudio 3563</a>). Entre los jóvenes, más del 70% se informa por redes e internet, y tienden a señalar el origen de los bulos según su propia ideología (<a class="ci" data-f="ruas">Rúas-Araújo y Seijas-Vidal, 2026</a>).</p>
+    <p>En España ya había señales de todo esto. En las generales de 2023, las redes se movieron sobre todo por lo que pasaba fuera de ellas, como las entrevistas y los debates (<a class="ci" data-f="lopez">López-López y otros, 2026</a>). En TikTok, Vox y Sumar fueron los que mejor se adaptaron al lenguaje viral, mientras que el PP se centró en criticar a Sánchez (<a class="ci" data-f="senra">Senra-Silva y otros, 2025</a>). En las europeas de 2024, Se Acabó la Fiesta, el partido de Alvise Pérez, logró más de 798.000 votos, y según Rodríguez las redes fueron clave para llegar a los jóvenes (<a class="ci" data-f="marcos">Vozpópuli</a>).</p>
+    <p>Por eso, lo más importante de este trabajo son sus fuentes. En redes circulan muchos datos sin comprobar, y una sola fuente no basta para saber qué ha pasado. Se han usado siete tipos: las propias redes sociales, las herramientas que miden su actividad, la prensa digital, la prensa en papel, las entrevistas en medios, los expertos y estudios académicos, y las fuentes oficiales. Cada una aporta algo distinto y ayuda a comprobar lo que dicen las demás.</p>
+    <p>Los datos de las redes sociales salen sobre todo de dos páginas web. La primera es Poder Digital, creada por la consultora Vinces y publicada por el diario Demócrata<sup><a class="c" data-f="pd3"></a></sup>. Analiza 5.533 perfiles públicos y puntúa su influencia de 0 a 100, según la frecuencia con la que publican, las interacciones que consiguen y la originalidad de sus contenidos. También muestra las publicaciones con más interacciones de las últimas 30 horas. La segunda es Tweet Elecciones, creada por Javier Ábrego con datos de Tweet Binder<sup><a class="c" data-f="te2"></a></sup>. Sigue desde el 5 de octubre las cuentas en X de 24 partidos y 69 políticos, además de 12 cuentas de TikTok, y recoge sus publicaciones, interacciones y visualizaciones. Las dos se complementan, aunque sus cifras no siempre coinciden, porque cada una mide a su manera y en momentos distintos.</p>
+    <p>Toda la información de audiencia y los datos sobre las redes sociales los he recopilado de estas dos páginas, Tweet Elecciones y Poder Digital, dos medios que recogen datos sobre las redes sociales, y se han ido contabilizando a través de un <i>prompt</i> de Claude<sup><a class="c" data-f="claude"></a></sup>.</p>
+    <p class="thesis">El trabajo parte de una idea principal: en esta campaña, los partidos usaron las redes más para movilizar a los suyos y llamar la atención que para convencer a quienes piensan distinto.</p>
+    <p>Para comprobarlo, se analiza qué publicaron, cómo lo hicieron y qué respuesta tuvieron en los cuatro tramos de la campaña<sup><a class="c" data-f="jec"></a></sup>.</p>
+  </section>
+
+  <section id="tramo-1">
+    <h2>Tramo 1 (5-20 de octubre): el PP marca el tono</h2>
+    <p>El primer tramo estuvo marcado por el nuevo estilo del PP. El 17 de octubre, la cuenta oficial del partido publicó una imagen hecha con IA a partir de una foto real de Sánchez besando a su mujer, en la que ella aparecía sustituida por el exministro José Luis Ábalos. La imagen rozó los tres millones de visualizaciones<sup><a class="c" data-f="kaplan"></a></sup>.</p>
+    <!--POST pp-foto-->
+    <p>Sin embargo, que una publicación sea muy vista no significa que su autor domine la conversación. Entre el 10 y el 12 de octubre, PSOE y Vox acapararon el 84,3% de la conversación sobre partidos en redes, frente al 7,5% del PP. Entre los líderes, Sánchez concentraba el 45,7% de las menciones, Feijóo el 27,5% y Abascal el 18,2%. Frente Amplio vivió su primer momento de atención con la proclamación de Colau como candidata, el 12 de octubre<sup><a class="c" data-f="castano1"></a></sup>. El estratega digital José Gabriel García resumía así el arranque: el PSOE había encontrado un tono propio, mientras que el PP aún buscaba su identidad y a veces se acercaba demasiado a las fórmulas de Vox<sup><a class="c" data-f="jh"></a></sup>.</p>
+    <p>El gráfico siguiente muestra cómo se repartía la conversación en redes entre los partidos al comienzo de la precampaña y cómo había cambiado al final del segundo tramo.</p>
+    <p>Los datos añaden un protagonista temprano, Jordi Wild. El 9 de octubre, Abascal aceptó su invitación con un tuit muy breve que superó los 10,7 millones de visualizaciones<sup><a class="c" data-f="te2"></a></sup>, y repitió el mensaje en TikTok, donde sumó 2,8 millones. Dos días después, la cuenta de Vox logró 3,7 millones de visualizaciones en TikTok con un vídeo en el que prometía «recuperarlo todo»<sup><a class="c" data-f="te1"></a></sup>.</p>
+    <!--GRAFICO 1-->
+    <!--GRAFICO 2-->
+  </section>
+
+  <section id="tramo-2">
+    <h2>Tramo 2 (21-26 de octubre): «Sí, soy zurdo»</h2>
+    <p>El 21 de octubre, aprovechando la visita a España del presidente argentino Javier Milei, que usa la palabra «zurdo» para descalificar a la izquierda, Sánchez publicó en X un vídeo en el que enumeraba medidas de su Gobierno, como la subida del salario mínimo y de las pensiones, y terminaba diciendo que era «zurdo y a mucha honra»<sup><a class="c" data-f="lorao1"></a></sup>. Ese mismo día, el PSOE colgó en su sede de Ferraz una lona que daba la bienvenida a Milei en nombre de los zurdos<sup><a class="c" data-f="rtvc2"></a></sup>. Es un ejemplo claro de comunicación de identidad: el partido convierte un insulto en un lema de orgullo.</p>
+    <!--POST sanchez-zurdo-->
+    <p>La respuesta del PP llegó enseguida: un vídeo hecho con IA en el que versiones falsas de personas del entorno socialista, como Begoña Gómez, Zapatero o Santos Cerdán, repetían la fórmula del «sí, soy zurdo» para referirse a los asuntos por los que están siendo investigados. Superó los dos millones de visualizaciones en X<sup><a class="c" data-f="odriozola"></a></sup>. El vídeo tuvo consecuencias: Leire Díez presentó una querella contra el PP y Begoña Gómez lo denunció por usar su imagen y una imitación de su voz<sup><a class="c" data-f="rtvc1"></a></sup>.</p>
+    <!--POST pp-zurdos-->
+    <p>Al día siguiente, el 22 de octubre, Sánchez fue entrevistado en La Revuelta, de RTVE. Lo vieron 4.387.000 espectadores de media, y RTVE contabilizó 38,42 millones de visualizaciones en redes de los vídeos relacionados con el programa<sup><a class="c" data-f="castano2"></a></sup>. La televisión se convertía así en una fábrica de contenido para las redes.</p>
+    <!--POST revuelta-->
+    <p>Este tramo concentró también los tuits más vistos e interactuados de la campaña en X. El 23 de octubre, Sánchez aceptó la invitación de Jordi Wild con un mensaje que alcanzó 14,4 millones de visualizaciones, el más visto de toda la campaña. Y el 26 de octubre, tras la victoria de Lula en Brasil, escribió que lo ocurrido allí pasará también en España: es la publicación con más interacciones de toda la campaña en X (226.108), seguida ese mismo día por otro mensaje suyo que presentaba a España como la «aldea gala» de Europa (122.898)<sup><a class="c" data-f="te2"></a></sup>.</p>
+    <div class="pair"><!--POST sanchez-wild--><!--POST sanchez-lula--></div>
+    <p>Ese 26 de octubre fue el segundo día con más interacciones de la campaña<sup><a class="c" data-f="te2"></a></sup>. El «Sí, soy zurdo» también funcionó en TikTok, con 5,3 millones de visualizaciones, y la respuesta del PP en X, «Sí, son zurdos», superó los 2,3 millones.</p>
+    <!--GRAFICO 3-->
+    <!--GRAFICO 4-->
+  </section>
+
+  <section id="tramo-3">
+    <h2>Tramo 3 (27 de octubre-12 de noviembre): vídeos personales y el efecto La Revuelta</h2>
+    <p>El 28 de octubre se produjo el accidente ferroviario de Urda, con 69 muertos, que terminó con la dimisión del ministro de Transportes, Óscar Puente<sup><a class="c" data-f="munoz"></a></sup>. Puente era el político con más interacciones acumuladas en X desde el inicio de la precampaña<sup><a class="c" data-f="castano2"></a></sup>, así que el PSOE perdió a uno de sus perfiles más activos.</p>
+    <p>El 4 de noviembre, tras la derrota de Donald Trump en las elecciones de mitad de mandato de Estados Unidos, Sánchez publicó en X un mensaje en el que relacionaba ese resultado con lo ocurrido en Brasil y anunciaba que pronto pasaría lo mismo en España, frente a lo que llamó la ola ultra de Feijóo y Abascal. Superó los dos millones de visualizaciones y las 145.000 interacciones. El mismo día, Montero publicó en TikTok su propia lectura, con 585.104 visualizaciones y 103.511 interacciones<sup><a class="c" data-f="dem-trump"></a></sup>.</p>
+    <!--POST sanchez-trump-->
+    <p>Al día siguiente llegó la publicación con más interacciones de todas las recogidas en este trabajo. Montero subió a TikTok un vídeo en el que abraza a la cantante Metrika durante el estreno de su cortometraje, al que también acudió Colau. Superó los 2,3 millones de visualizaciones y sumó 382.347 interacciones, entre ellas 107.511 veces compartido, más de cuatro veces lo que logró la segunda publicación del día. Esto se atribuye a una estrategia pensada para un público joven<sup><a class="c" data-f="dem-metrika"></a></sup>.</p>
+    <!--POST montero-metrika-->
+    <p>El 8 de noviembre, las cuentas de los partidos se movían en cifras mucho menores. Los datos situaban en cabeza un vídeo de TikTok del PSC, con 33.868 interacciones y casi 9.000 veces compartido, seguido de la llamada de Frente Amplio a comentar «CALCULADORA» (29.275 interacciones) y de un mensaje del PSOE que presentaba a España como un «faro» (24.895). El PP de Madrid colocó dos publicaciones sobre Valencia; una de ellas contraponía la presencia en el barrio del Cabanyal con los viajes en el avión oficial Falcon<sup><a class="c" data-f="dem-psc"></a></sup>.</p>
+    <p>El gran momento viral del tramo fue la entrevista de Abascal en La Revuelta, el 9 de noviembre, la más vista del programa hasta entonces, con 4.815.000 espectadores<sup><a class="c" data-f="ruiz1"></a></sup>. En las horas siguientes, Abascal acaparó las redes: un vídeo de TikTok en el que afirmaba que el principal machismo es el «importado» sumó 133.899 interacciones; otro sobre Ceuta, 99.914; y un mensaje de agradecimiento en Instagram, 96.207. La cuenta de Vox ocupó siete de los ocho primeros puestos entre los partidos, con publicaciones como una respuesta a Sánchez (93.864 interacciones) o el momento en que Abascal regaló a Broncano una bandera de Ceuta (86.200). Sánchez contestó en X con un mensaje contra las amenazas a cómicos y periodistas, que logró 101.796 interacciones, y Colau celebró su propio paso por el programa con un post de Instagram que sumó 81.531<sup><a class="c" data-f="dem-abascal"></a></sup>.</p>
+    <p>Mientras tanto, el PP y sus Nuevas Generaciones recuperaron el lapsus «Anotop At» de Feijóo para hacer memes dirigidos al voto joven<sup><a class="c" data-f="dem-anotop"></a></sup>. Llegó a circular un cartel falso del candidato con esa frase, que su autor reconoció que era una broma<sup><a class="c" data-f="maldita"></a></sup>.</p>
+    <!--POST anotop-->
+    <p>Otras publicaciones completan el mapa de este tramo. El 5 de noviembre, un mensaje de Feijóo en apoyo a la opositora venezolana María Corina Machado sumó 57.380 interacciones, y Montero dedicó un segundo vídeo a Metrika que logró 34.191 interacciones y más de 259.000 reproducciones<sup><a class="c" data-f="dem-metrika"></a></sup>.</p>
+    <p>Tras La Revuelta, Abascal siguió sumando: un TikTok sobre inmigración y deportaciones (62.576 interacciones), un mensaje de agradecimiento en X (62.466) y un vídeo de la trastienda del programa (57.878). La cuenta de Vox presentó como un récord la audiencia de su líder (64.861), y el PSOE de la Comunidad de Madrid logró 47.090 interacciones con un vídeo en TikTok<sup><a class="c" data-f="dem-abascal"></a></sup>. Feijóo, por su parte, acudió a El Hormiguero, aunque, según una crónica de Ara, la conversación de las cuentas de extrema derecha tapó su intento de ganar impulso<sup><a class="c" data-f="gutierrez"></a></sup>.</p>
+    <p>En TikTok, el vídeo más visto de la campaña entre las cuentas que sigue Tweet Elecciones no fue de ninguno de los cinco candidatos analizados, sino de Gabriel Rufián (ERC): una publicación del 2 de noviembre titulada «Esta ya me la sé», que llegó a 22,3 millones de visualizaciones y 3,2 millones de interacciones<sup><a class="c" data-f="te1"></a></sup>. En X, tras el accidente de Urda, Abascal publicó un mensaje de indignación por el abandono de los trenes (68.706 interacciones), y Sánchez defendió a Óscar Puente tras su dimisión (79.305). El 11 de noviembre, el comunicado de Vox contra RTVE y El Terrat por la entrevista de La Revuelta llegó a 13,9 millones de visualizaciones, el segundo tuit más visto de la campaña<sup><a class="c" data-f="te2"></a></sup>.</p>
+    <!--POST ig-reel-->
+    <!--GRAFICO 5-->
+    <!--GRAFICO 6-->
+  </section>
+
+  <section id="tramo-4">
+    <h2>Tramo 4 (13-29 de noviembre): canciones, fútbol y creadores de contenido</h2>
+    <p>La campaña oficial empezó con las entrevistas de Jordi Wild en YouTube. La de Sánchez sumaba 6,3 millones de reproducciones, la de Feijóo 5,5 y la de Colau 3,5, aunque Colau fue la que consiguió más «me gusta» por cada mil visualizaciones. Abascal no participó porque Vox canceló su entrevista tras la polémica con La Revuelta<sup><a class="c" data-f="sanchezd"></a></sup>.</p>
+    <p>Si se comparan las dos grandes vías de entrevista de la campaña, Abascal logró la mayor audiencia en televisión con La Revuelta, y Sánchez, el mayor número de reproducciones en YouTube con Jordi Wild<sup><a class="c" data-f="sanchezd"></a></sup>.</p>
+    <p>El fenómeno más original de la campaña nació fuera de los partidos. En un acto en Salamanca, la portavoz del PP, Ester Muñoz, dijo que a Sánchez no le iba a votar nadie. Un cocinero valenciano de 42 años escribió una respuesta, la convirtió en canción con una herramienta de IA y la difundió en redes: «Yo sí te voy a votar». La canción se usó en cerca de 9.000 vídeos distintos solo en TikTok, muchos de simpatizantes grabándose mientras la bailan<sup><a class="c" data-f="borras"></a></sup>. Sánchez la adoptó en un mitin como la canción de la campaña y dio las gracias a Muñoz con ironía; el vídeo del PSOE en TikTok con ese agradecimiento sumó 47.444 interacciones y 293.738 visualizaciones<sup><a class="c" data-f="dem-ronaldo"></a></sup>. El consultor Iván Redondo la ha puesto como ejemplo de la primera campaña «híbrida»: los ciudadanos anónimos empujan la campaña y los políticos los siguen<sup><a class="c" data-f="borras"></a></sup>.</p>
+    <div class="pair tk"><!--POST psoe-cancion--><!--POST psoe-ester--></div>
+    <p>El PP respondió con su propio golpe viral. El 17 de noviembre, su cuenta de TikTok publicó un montaje con IA en el que la cara de Feijóo sustituye a la de Cristiano Ronaldo en una escena en la que el futbolista dice que no es el número siete, sino el número uno. Logró 58.787 interacciones y 306.159 visualizaciones, y casi tres de cada diez interacciones fueron veces que se compartió, lo que explica su alcance. Fue la publicación más destacada de las 1.163 que difundieron los partidos en esas 30 horas. El PP de Madrid usó un formato parecido para atacar a Sánchez con un primer plano de su entrevista con Carlos Franganillo, aclarando en tono de broma que no era IA, y superó las 355.000 visualizaciones<sup><a class="c" data-f="dem-ronaldo"></a></sup>.</p>
+    <div class="pair"><!--POST pp-ronaldo--><!--POST ppmadrid--></div>
+    <p>El 19 de noviembre, el cara a cara entre Sánchez y Feijóo reunió a 10,2 millones de espectadores en televisión y llegó al 83,6% de cuota entre los jóvenes de 13 a 24 años<sup><a class="c" data-f="ruiz2"></a></sup>. En este último tramo, las publicaciones de los partidos se parecen cada vez más a las de los creadores de contenido: canciones, fútbol, memes y respuestas rápidas al rival.</p>
+    <p>En el debate, el momento más tenso llegó cuando Feijóo preguntó a Sánchez si habría bailado en los mítines de haber muerto un familiar suyo en un accidente de tren<sup><a class="c" data-f="lorao2"></a></sup>. Feijóo marcó el tono del cara a cara al afirmar que Sánchez no es un presidente decente<sup><a class="c" data-f="lorao3"></a></sup>, y Sánchez acabó pidiendo perdón por la corrupción y por los accidentes de tren<sup><a class="c" data-f="orriols"></a></sup>, aunque defendió al PSOE como el partido más limpio de la democracia<sup><a class="c" data-f="euronews"></a></sup>.</p>
+    <p>Según los datos de aquel día, el cara a cara fue el de más interacciones de toda la campaña en X: los tuits publicados ese 19 de noviembre recibieron 1,54 millones. En conjunto, el último tramo fue el más intenso, con una media de 927.523 interacciones diarias, frente a las 652.571 del primero<sup><a class="c" data-f="te2"></a></sup>. Durante la semana de las entrevistas de Jordi Wild, Colau le dirigió un mensaje en X que alcanzó casi 3,9 millones de visualizaciones.</p>
+    <!--POST colau-->
+    <p>El 22 de noviembre, Sánchez fue el político con más interacciones (178.899), más menciones (28.147) y más visualizaciones (5,47 millones); Vox, el partido con más interacciones (49.910) y visualizaciones (1,62 millones), y el PSOE, el partido más nombrado (48.374). Los políticos, los partidos y los medios hablaron sobre todo de la campaña y los mítines, pero lo que más interesó a la gente fueron los debates electorales<sup><a class="c" data-f="bol23"></a></sup>.</p>
+    <p>El 24 de noviembre, según Poder Digital, en las 30 horas anteriores, la publicación con más interacciones en X fue un mensaje de Sánchez en defensa de la muerte digna en el que criticaba a Feijóo (40.911 interacciones), y en TikTok, un vídeo de Óscar Puente titulado «New Remix» (78.546). A cinco días de la votación, la etiqueta de la canción «Yo sí te voy a votar» seguía entre lo más compartido<sup><a class="c" data-f="pd1"></a></sup>.</p>
+    <p>En la última semana, el centro de la campaña pasó a TikTok. Del 24 al 25 de noviembre, la publicación con más interacciones fue un TikTok de Alvise Pérez (56.196). Le siguieron Colau en Instagram (52.954), que respondía a lo que llama el bulo de que destrozó Barcelona, y Rufián en X (48.084). Dos días después llegó la publicación más fuerte de todo el tramo: la «carta a la ciudadanía» de Feijóo en TikTok, en la que se presenta como «un político honrado». Sumó 179.940 interacciones y 845.588 reproducciones. Detrás quedaron Abascal con «Madrid es Sentido Común» (95.995) y Sánchez en casa del youtuber Plex (81.538)<sup><a class="c" data-f="pd2"></a></sup>.</p>
+    <p>En X, la actividad se triplicó en esos días: las interacciones pasaron de 563.084 el 24 de noviembre a 1.867.869 el 26. El PSOE fue el partido con más engagement, menciones y visualizaciones el 24 y el 25, y Sánchez fue el político con más engagement todos los días<sup><a class="c" data-f="bol25"></a></sup>. El 25, sin embargo, Feijóo tuvo más visualizaciones (5,1 millones)<sup><a class="c" data-f="bol26"></a></sup>. El 26, el PP pasó delante en engagement (110.381) y visualizaciones (4,1 millones), mientras Sánchez llegó a 332.545 de engagement y 5,9 millones de visualizaciones. Ese día, Colau fue quien más seguidores ganó (+3.103)<sup><a class="c" data-f="bol27"></a></sup>.</p>
+    <p>El sábado 28 fue la jornada de reflexión. En X, el PP tuvo más engagement (70.048) y Óscar Puente, más visualizaciones (4,1 millones); a la gente le interesó sobre todo el pacto entre PP y Vox<sup><a class="c" data-f="bol29"></a></sup>.</p>
+    <p>El domingo 29 se votó, y en redes el día tuvo dos partes: las llamadas al voto de la mañana y los mensajes de la noche, tras los resultados. Poder Digital midió 1.448 publicaciones entre el sábado a las 21:46 y el lunes a las 03:46. La que más interacciones tuvo fue un TikTok de Irene Montero publicado a las 12:08, con 122.591 interacciones y 988.234 reproducciones. Sánchez colocó dos publicaciones de la mañana entre las diez primeras, las dos pidiendo el voto. Por la tarde, a las 16:26, Abascal publicó en Instagram un agradecimiento que sumó 93.124 interacciones, y Rufián también entró en el top con una publicación en Instagram (81.019). Feijóo y Colau no aparecen entre las diez primeras<sup><a class="c" data-f="pd2"></a></sup>.</p>
+    <p>Con los resultados, la conversación cambió de tono. Sánchez publicó en X a las 23:55 un mensaje a la España progresista (77.667 interacciones), y Abascal, a las 00:21 del lunes, un TikTok con el lema «¡Misión cumplida!» (91.416)<sup><a class="c" data-f="pd2"></a></sup>.</p>
+    <!--POST vox-noche-->
+    <p>En X, según el boletín de Tweet Elecciones del 30 de noviembre, Feijóo fue el político con más engagement (250.464) y más visualizaciones (9 millones); su mensaje «¡Gracias, España!» sumó 118.806 interacciones. Sánchez fue el más nombrado (91.462 menciones). Entre los partidos, Vox tuvo más engagement (112.048), el PSOE más menciones (135.662) y el PP más visualizaciones (3 millones)<sup><a class="c" data-f="bol30"></a></sup>.</p>
+    <!--GRAFICO 7-->
+    <!--GRAFICO 8-->
+  </section>
+
+  <section id="cuatro-tramos">
+    <h2>Los cuatro tramos juntos</h2>
+    <!--GRAFICO 9-->
+    <!--GRAFICO 10-->
+  </section>
+
+  <section id="conclusion">
+    <h2>Conclusión<br>Un juego en el que somos cómplices</h2>
+    <p>Como que nos relacionamos con los demás. Desde esta base, todo suena bomit, todo el mundo puede estar en contacto con todo el mundo, sin distanciar, forjando vínculos más allá de la vista y el contacto físico. Para este fin nacieron las redes sociales, pero, como todo invento, con el tiempo se fue aprovechando no para lo que en un principio se creó, sino para hacer totalmente lo contrario. Las redes sociales funcionan a través de algoritmos, dichos algoritmos dirigidos por personas que siquiera conocemos y que en su mayoría forma no tienen buenas intenciones. La mayoría de las veces crea un algoritmo cuya función es atraparte lo máximo posible en esta red social, provocando en algunos casos dependencia y adicción a utilizarlas.</p>
+    <p>Y aquí es donde entran los partidos políticos y un jugador que pocos hablan, y es incluso más importante. Vivimos en una época en la que no solo las redes sociales, en las cuales predominan los populismos, son populismo, son realmente relatos totalmente exagerados y sacados de contexto que se utilizan mayoritariamente para hacer que gente que está menos informada y que conozca menos cómo hacerlo se empiece a radicalizar. Esto es muy común en ciertos partidos, y lo han sabido aprovechar sobre todo con temas como la inmigración, catástrofes naturales o incluso accidentes ferroviarios. Pero este trabajo no lo pondría a hacer solos, porque qui entra el jugador clave, sí, efectivamente, los propios periodistas. Periodistas o que son muy malos o que están en servicio de quien pudiera ser, se inventan bulos o indican en problemas que realmente no lo son. Se ve bien rápido, no durante la campaña electoral, sino donde mejor se me es después, inventándose un supuesto pucherazo (el mejor pucherazo de la historia, donde el que lo hace pierde las selecciones) y alimentando rumores sobre los futuros pactos del próximo gobierno.</p>
+    <p>La cuestión es la siguiente: ¿qué consecuencias tienen lo que hacen los partidos políticos en redes durante la campaña? Yo, en lo personal, he podido entrevistar a diferentes personas de mi entorno cercano<sup><a class="c" data-f="entrevistas-propias"></a></sup>, y me encuentro con la gente mayor; no tiene los mismos avataches en redes que un joven. Una gran parte me decía, por ejemplo, que no entendían cómo estaban llevando la campaña electoral el partido político VOX, Partido Popular.</p>
+    <p>Podríamos entrar en el debate de cómo políticos están empezando a evitar los medios de comunicación tradicionales para ir a sitios donde se les exige menos y su público es más joven, pero no lo voy a hacer. Hace poco me hice  aficionado de la saga de los juegos del hambre. En esta saga, uno de los elementos centrales es la arena (las redes sociales) y la retransmiten 24 horas al día para tener contento a los habitantes de Panem (nosotros viendo las redes sociales) y vemos cómo entre los tributos se matan y gana el mejor (vemos a los partidos políticos pelearse entre ellos). Al final, al cabo, somos cómplices de la incompetencia de nuestros políticos, y cuando se dice la famosa frase “tenemos unos políticos muy malos”, realmente no tenemos los políticos que toleramos y consentimos y, sobre todo, no exigimos.</p>
+  </section>
+  </article>
+</main>
+
+<!-- Menú oculto: se abre con el botón de tres rayas o al pulsar una cita -->
+<dialog id="menu" aria-label="Menú de citas y gráficos">
+  <div class="mh">
+    <div class="tabs" role="tablist" aria-label="Secciones del menú">
+      <button type="button" role="tab" id="t-citas" aria-controls="p-citas" aria-selected="true">Citas <span><!--NFUENTES--></span></button>
+      <button type="button" role="tab" id="t-graficos" aria-controls="p-graficos" aria-selected="false" tabindex="-1">Gráficos <span><!--NGRAFICOS--></span></button>
+    </div>
+    <button type="button" id="cierra" aria-label="Cerrar el menú">✕</button>
+  </div>
+  <div class="panel" role="tabpanel" id="p-citas" aria-labelledby="t-citas">
+    <p class="sub">Fuentes utilizadas y qué me ha aportado cada una. Pulsa una cita del texto para ver su fuente aquí.</p>
+    <input id="q" type="search" placeholder="Buscar en las citas" aria-label="Buscar en las citas">
+    <!--FUENTES-->
+    <p id="nada" hidden>No hay ninguna cita con esas palabras.</p>
+  </div>
+  <div class="panel" role="tabpanel" id="p-graficos" aria-labelledby="t-graficos" hidden>
+    <p class="sub">Los gráficos del trabajo. Pulsa uno para verlo en grande.</p>
+    <!--MENUGRAFICOS-->
+  </div>
+</dialog>
+<dialog id="lb" aria-label="Gráfico ampliado"><img alt=""><button aria-label="Cerrar">✕</button></dialog>
+<footer>Evolución de la campaña electoral de los partidos políticos a través de redes sociales y su impacto · Miguel Rodríguez Parro · 2026</footer>
+
+<script>
+{
+const $=q=>document.querySelector(q),$$=q=>document.querySelectorAll(q);
+/* Gráficos a pantalla completa; en el móvil en vertical se giran para que quepan enteros */
+const lb=$('#lb'),gi=lb.querySelector('img');
+const ajusta=()=>{const W=innerWidth,H=innerHeight,r=gi.naturalWidth/gi.naturalHeight||1.8,gira=W<700&&H>W;
+ lb.classList.toggle('rot',gira);gi.style.width=(gira?Math.min(H-20,(W-14)*r):Math.min(W-32,(H-32)*r,1500))+'px'};
+const amplia=i=>{gi.src=i.src;gi.alt=i.alt;lb.showModal();ajusta();gi.decode&&gi.decode().then(ajusta,()=>{})};
+addEventListener('resize',()=>{if(lb.open)ajusta()});
+lb.addEventListener('click',()=>lb.close());
+$$('.g').forEach(g=>{const i=g.querySelector('img');i.addEventListener('click',()=>amplia(i));g.querySelector('.amp').addEventListener('click',()=>amplia(i))});
+
+/* Menú oculto con dos secciones: citas y gráficos */
+const menu=$('#menu'),abre=$('#abre'),q=$('#q'),tabs=[...$$('.tabs button')],panel=t=>document.getElementById(t.getAttribute('aria-controls'));
+const seccion=t=>tabs.forEach(b=>{const si=b===t;b.setAttribute('aria-selected',si);b.tabIndex=si?0:-1;panel(b).hidden=!si});
+const suelta=()=>$$('.src.hit').forEach(x=>x.classList.remove('hit'));
+const abrir=()=>{$$('.mg').forEach(m=>{const i=m.querySelector('img');if(!i.src)i.src=$('#grafico-'+m.dataset.g+' img').src});
+ if(!menu.open)menu.showModal();abre.setAttribute('aria-expanded',true)};
+abre.addEventListener('click',abrir);
+$('#cierra').addEventListener('click',()=>menu.close());
+menu.addEventListener('click',e=>{if(e.target===menu)menu.close()});
+menu.addEventListener('close',()=>{abre.setAttribute('aria-expanded',false);suelta()});
+tabs.forEach((t,n)=>{t.addEventListener('click',()=>seccion(t));
+ t.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){const o=tabs[1-n];seccion(o);o.focus()}})});
+$$('.mg').forEach(m=>{const g=$('#grafico-'+m.dataset.g);
+ m.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>amplia(g.querySelector('img'))));
+ m.querySelector('a').addEventListener('click',e=>{e.preventDefault();menu.close();g.scrollIntoView()})});
+/* Buscador de citas */
+const llano=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const filtra=()=>{const v=llano(q.value.trim());let total=0;suelta();
+ $$('.grp').forEach(g=>{let n=0;g.querySelectorAll('.src').forEach(s=>{s.hidden=!!v&&!llano(s.textContent).includes(v);if(!s.hidden)n++});g.hidden=!n;total+=n});$('#nada').hidden=!!total};
+q.addEventListener('input',filtra);
+/* Al pulsar una cita del texto se abre el menú en su fuente */
+$$('a.c,a.ci').forEach(c=>c.addEventListener('click',e=>{const f=document.getElementById('f-'+c.dataset.f);if(!f)return;
+ e.preventDefault();q.value='';filtra();seccion(tabs[0]);abrir();
+ f.classList.add('hit');f.tabIndex=-1;f.focus({preventScroll:true});panel(tabs[0]).scrollTop=f.offsetTop-40}));
+
+/* Barra de lectura */
+const bar=$('#bar');
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=h.scrollTop/(h.scrollHeight-h.clientHeight)*100+'%'},{passive:true});
+}
+</script>
+</body>
+</html>
